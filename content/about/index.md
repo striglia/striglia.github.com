@@ -1,0 +1,6 @@
+---
+title: "About"
+date: 2024-03-02T16:53:02+00:00
+---
+
+<p>I live in SF! Been here a decade and hopefully will stay a decade more.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://images.unsplash.com/photo-1460339594641-eb86e8402669?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMTc3M3wwfDF8c2VhcmNofDV8fGJlcm5hbCUyMGhpbGx8ZW58MHx8fHwxNzA5NDExMzExfDA&amp;ixlib=rb-4.0.3&amp;q=80&amp;w=2000" class="kg-image" alt="person standing on cliff over city" loading="lazy"><figcaption><span style="white-space: pre-wrap;">Photo by </span><a href="https://unsplash.com/@kace"><span style="white-space: pre-wrap;">Kace Rodriguez</span></a><span style="white-space: pre-wrap;"> / </span><a href="https://unsplash.com/?utm_source=ghost&amp;utm_medium=referral&amp;utm_campaign=api-credit"><span style="white-space: pre-wrap;">Unsplash</span></a></figcaption></figure><p>I am a senior staff software engineer at Stripe, making moving and managing money work as easily as you wish it did (not the way it actually does). </p><p>I live with an incorrigible corgi (Waffles) and the best wife anyone could hope for. If I'm lucky right now, I'm wandering the streets and hills of SF, hunting for a fascinating windy alleyway, or secret stairs, or a gorgeous blue sky full of interesting clouds.</p>

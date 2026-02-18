@@ -1,0 +1,58 @@
+baseURL = 'https://locallyoptimal.com/'
+languageCode = 'en-us'
+title = 'Locally Optimal'
+theme = 'hugo-theme-flat'
+copyright = '© Scott Triglia'
+
+# Match Ghost's URL structure: locallyoptimal.com/post-slug/
+[permalinks]
+  posts = '/:slug/'
+
+[params]
+  description = 'Technical thoughts from a leadership minded IC'
+  mainSections = ['posts']
+  themeMode = "dark"
+  themeToggle = true
+  postPreview = true
+  showPublishDate = true
+  showWordCount = true
+  showReadingTime = true
+
+[[params.footer_rows]]
+[[params.footer_rows.items]]
+  name = "Scott Triglia"
+  pre = "© Scott Triglia"
+
+[[params.footer_rows]]
+[[params.footer_rows.items]]
+  name = "Hugo"
+  url = "https://gohugo.io"
+  pre = "Powered by <a href=\"https://gohugo.io\">Hugo</a>"
+[[params.footer_rows.items]]
+  name = "theme flat"
+  url = "https://github.com/leafee98/hugo-theme-flat"
+  pre = "Theme <a href=\"https://github.com/leafee98/hugo-theme-flat\">hugo-theme-flat</a>"
+
+[[menus.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+
+[[menus.main]]
+  name = "About"
+  url = "/about/"
+  weight = 20
+
+[taxonomies]
+  tag = 'tags'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[privacy]
+  [privacy.x]
+    disabled = false
+    enableDNT = true
+    simple = true
