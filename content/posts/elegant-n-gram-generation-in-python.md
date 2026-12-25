@@ -1,7 +1,11 @@
 ---
 title: "Elegant n-gram generation in Python"
 date: 2013-01-20T12:51:00-08:00
-tags: ["python"]
+# Preserve both URLs for existing inbound links without listing the post.
+build:
+  list: never
+sitemap:
+  disable: true
 aliases: ["/blog/2013/01/20/elegant-n-gram-generation-in-python/"]
 ---
 

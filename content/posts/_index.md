@@ -15,7 +15,6 @@ title: Posts
   <ul>
     <li><a href="https://increment.com/testing/testing-at-scale/">Testing at scale</a> <span>Increment · Q&amp;A · 2019</span></li>
     <li><a href="https://doi.org/10.1017/CBO9781139042918.012">Distributed Gibbs sampling for latent variable models</a> <span>Scaling Up Machine Learning · Coauthor · 2012</span></li>
-    <li><a href="https://doi.org/10.1002/qj.788">Downscaling projections of Indian monsoon rainfall using a non-homogeneous hidden Markov model</a> <span>Quarterly Journal of the Royal Meteorological Society · Coauthor · 2011</span></li>
   </ul>
 </details>
 <h2>Blog posts</h2>
