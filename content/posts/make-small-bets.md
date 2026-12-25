@@ -2,7 +2,8 @@
 title: "Make more bets, make them smaller, re-invest in what works"
 date: 2019-06-24T00:00:00-07:00
 tags: ["leadership"]
-aliases: ["/blog/2019/06/24/make-small-bets/"]
+slug: "make-small-bets"
+aliases: ["/make-more-bets-make-them-smaller-re-invest-in-what-works/", "/blog/2019/06/24/make-small-bets/"]
 ---
 
 As you go from coding from specs, to designing project plans, to building team roadmaps, to leading groups, there is a consistent theme of getting more comfortable with handling uncertainty. It goes from something you rarely have to think about to an omnipresent part of work life. Feedback loops take longer to return a signal on what's working, and the signal you do get is increasingly muddy and uncertain.

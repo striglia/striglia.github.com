@@ -2,7 +2,8 @@
 title: "PyconAU 2015 field notes"
 date: 2015-08-25T19:16:00-07:00
 tags: ["conferences"]
-aliases: ["/blog/2015/08/25/pyconau-field-notes/"]
+slug: "pyconau-field-notes"
+aliases: ["/pyconau-2015-field-notes/", "/blog/2015/08/25/pyconau-field-notes/"]
 ---
 
 I was lucky enough to speak at PyconAU 2015, in Brisbane! Least I can do is write up some notes about the talks I particularly enjoyed. Here they lie, somewhat edited and mostly linked against the conference website.

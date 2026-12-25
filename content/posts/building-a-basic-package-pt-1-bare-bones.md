@@ -2,7 +2,8 @@
 title: "Building a basic package pt. 1: Bare Bones"
 date: 2014-03-14T13:44:00-07:00
 tags: ["python"]
-aliases: ["/blog/2014/03/14/building-a-basic-package-pt-1-bare-bones/"]
+slug: "building-a-basic-package-pt-1-bare-bones"
+aliases: ["/building-a-basic-package-pt.-1-bare-bones/", "/blog/2014/03/14/building-a-basic-package-pt-1-bare-bones/"]
 ---
 
 Every once in a while I get the itch to turn some one off script I wrote into a proper package. Turns out advice on the subject is a little scattered, and if you're anything like me it can be frustrating to track down relevant posts on the entire subject. So, just for fun, let's walk through the process of taking a one-off script I wrote and making it into a nice python package, complete with isolated testing, uploading to pypi, and convenient installation.
