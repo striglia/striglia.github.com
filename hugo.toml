@@ -39,6 +39,11 @@ copyright = '© Scott Triglia'
   weight = 10
 
 [[menus.main]]
+  name = "Talks"
+  url = "/talks/"
+  weight = 15
+
+[[menus.main]]
   name = "About"
   url = "/about/"
   weight = 20
